@@ -1,0 +1,6 @@
+{
+  "name": "INFO NGESER — Kalkulator Anggaran Pendakian",
+  "description": "Kalkulator anggaran pendakian untuk merencanakan sewa peralatan, logistik, transportasi, dan estimasi patungan per orang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
