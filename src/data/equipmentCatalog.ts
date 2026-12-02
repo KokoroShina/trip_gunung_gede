@@ -54,7 +54,7 @@ export const EQUIPMENT_CATALOG: CatalogEquipment[] = [
     id: 'headlamp',
     name: 'Headlamp',
     category: 'Penerangan',
-    pricePerDay: 50000,
+    pricePerDay: 5000,
     unitLabel: 'unit / hari',
     svgType: 'headlamp',
     imagePath: '/src/assets/images/headlamp.jpg',
